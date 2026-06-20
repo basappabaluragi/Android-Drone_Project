@@ -1,0 +1,454 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:2:1-25:12
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\hbter\.gradle\caches\8.9\transforms\8c2f872bb69c6c2659e1a24116da4ea0\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\bc91893a9f1958280adbcfdd25c92fd9\transformed\navigation-common-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\ade3be20554b5856b612f38f97378c1f\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\4ed8303874a629101fc7e72cd25cf3a4\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\94171c8a3b2cdb72052d3d4d9d98c094\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\c3153e60d942cb9f08ab4bbae3744c34\transformed\navigation-fragment-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\9f95b3eb5c83ccb133ed2ee344598cb2\transformed\navigation-fragment-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\95eadfe5631d94b5176439fb1cc57a14\transformed\navigation-ui-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\10d652b3d5cacb1acda39d964f2edcde\transformed\navigation-ui-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\hbter\.gradle\caches\8.9\transforms\de89ae1f8b8fec547ec21daa76101caf\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9069b566a4110bae2f6a7567b01ba68f\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\584a132d80a80aede314666ead928bc4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bb3396f347add2160f41faf9056459aa\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\c465049f1d274691363f20fe94000e03\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\57b18d15a034c0bd241e69808d83e1f2\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\69468a232fa06ece6416c37aa1b0e7a5\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\99fc98d6a341f033ba1c9bac36c12db9\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\a66b90aca61d406dfc4510ca2f284872\transformed\jetified-activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\e4e6ccffacb2e2e94807eea8b1d3dd2a\transformed\jetified-activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f2579d7c75ae2f74c9de854810b3ccde\transformed\jetified-material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\b7cf2a920108f4ef97e7cdfe3d8ef501\transformed\jetified-activity-compose-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f36056338509ecbbbd9f8d325812ec5f\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3630d1c8c95e8094dd0963f2120f5bfc\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\fc75376edcd64f62aa1d6bd7aa284800\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4f74eee38add3b5be0bf25133d4e3d61\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9bbf5f05781e01994cf9eb2a3ae9698e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\dd5f3e7bbccfe23e3016ca5f3b9618ca\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\8688753b86581ab77dade0e5563b47ba\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\72e3f31d25b547b2dcac539a74b4e0c7\transformed\jetified-lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f97669945d7495b26b79edea1d419d66\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\11248b3c6d8e558d18616fb859ad1a4b\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\651b90408b8b8edf43bf1c710d75a9a3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5b024c1d1c9aa19625e30d6026388898\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\2a8cd26ab4be8987fc47abbf36cef667\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\b616ebc06b0de418e2fe07e50d703358\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5259a71d63bdbe62fc69975053e935e8\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\0c45a36162f46a33d3ef82eb91911912\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\1d9ac8d8d13153916a382f217d63c4fc\transformed\jetified-lifecycle-livedata-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\53ad8b4c158b2f650ae709aa75c1ab46\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f2569cc2e7a0553fc78aa91fa80d2959\transformed\jetified-lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f599d38939b17562fcbcdcc4a5c228da\transformed\jetified-animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\8867badfcecbd7766527aed7e5f09f36\transformed\jetified-material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f3b15e0005e5506ce634e69381544f45\transformed\jetified-animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\bd59937952cbe9c0594fe6de842f3b57\transformed\jetified-foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\724d4f815f2a4ac51701725bca5b8aec\transformed\jetified-foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\3066ac688e2faaaf17566d572d75e837\transformed\jetified-ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\437461e9bbf33601cc129c1f5e48f91b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\12fe683841bf6bc6c39531140968e2d2\transformed\jetified-ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\40ed1a96e458ab7fcd66e5eb078922e9\transformed\jetified-ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\b5cde9b21d2b770d3d792ac231458953\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\82d9d53a30085bfe780f0ed5b6b55854\transformed\jetified-ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\a85ee80527040bf2bddd39ba07b30378\transformed\jetified-material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\fd002a1b38b06cf1018b6df862800ed1\transformed\jetified-ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9a256b81fc2bd2e2f019ac8d5a12c880\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\66e41648f9287908820b8eb3fd411a65\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\980f81d66267368ec602975ff20cf03f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\0558b3afd50020ee8a806bf57c628a4f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\726e826bbc6f6f8f23e0b9070a470bb6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4e6500a1c55240d6b4068652f3e19efc\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\88ebbe4c946791db7768f9b54ce4b02f\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\2488cc48133b3d661595b254a92152d9\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3c7e5cb8d88c9cdd0f9103b4023cc520\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hbter\.gradle\caches\8.9\transforms\37493b4a8d7668f431e38e4965c5a7d6\transformed\jetified-graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\1839654cfef2957e86c4acadbae2740d\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\85689f480530918e375e3d3d92bca647\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\c4debd7450dfe84448d375d9ee4edbf9\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e5ff861ee57c50d932c79f458a2e888e\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cf2da9f9a1301bae84ce67287b2c14bf\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\a4aa0fa7810f512413c7a873eefa30ce\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4350781f7322ba2d2d55364a1b16b2e4\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\17c2f6b23cd913db5ea64278319b9c14\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\03a56a044de1f025411bf0954701744f\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\97766c7f340ae7e4cce0c5bf7113164c\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\6d440091e6cd38d79f85b9967a866a9c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\29d469df94145813b319371269a7f255\transformed\jetified-runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\c533d97648c354225ad9e3899aae96ac\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bd78f61398f9ee314b7e45cf9fe24000\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\6bf8491d0ab53d9752ee7ed0c572cc4e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e2ac8e73d357e7b8f031982bc0ac340c\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\hbter\.gradle\caches\8.9\transforms\603a3b82a079f2baf10c9e65ccba2167\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:4:5-23:19
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:4:5-23:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\hbter\.gradle\caches\8.9\transforms\de89ae1f8b8fec547ec21daa76101caf\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\hbter\.gradle\caches\8.9\transforms\de89ae1f8b8fec547ec21daa76101caf\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9069b566a4110bae2f6a7567b01ba68f\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9069b566a4110bae2f6a7567b01ba68f\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\6d440091e6cd38d79f85b9967a866a9c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\6d440091e6cd38d79f85b9967a866a9c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:9:9-63
+	android:icon
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:7:9-58
+	android:allowBackup
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:11:9-58
+	android:name
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:5:9-41
+activity#com.example.dronefleet.ui.main.MainActivity
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:13:9-21:20
+	android:exported
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:15:13-36
+	android:theme
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:16:13-62
+	android:name
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:14:13-49
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml:19:27-74
+uses-sdk
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\hbter\.gradle\caches\8.9\transforms\8c2f872bb69c6c2659e1a24116da4ea0\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\hbter\.gradle\caches\8.9\transforms\8c2f872bb69c6c2659e1a24116da4ea0\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\bc91893a9f1958280adbcfdd25c92fd9\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\bc91893a9f1958280adbcfdd25c92fd9\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\ade3be20554b5856b612f38f97378c1f\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\ade3be20554b5856b612f38f97378c1f\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\4ed8303874a629101fc7e72cd25cf3a4\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\4ed8303874a629101fc7e72cd25cf3a4\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\94171c8a3b2cdb72052d3d4d9d98c094\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\94171c8a3b2cdb72052d3d4d9d98c094\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\c3153e60d942cb9f08ab4bbae3744c34\transformed\navigation-fragment-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\c3153e60d942cb9f08ab4bbae3744c34\transformed\navigation-fragment-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\9f95b3eb5c83ccb133ed2ee344598cb2\transformed\navigation-fragment-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\9f95b3eb5c83ccb133ed2ee344598cb2\transformed\navigation-fragment-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\95eadfe5631d94b5176439fb1cc57a14\transformed\navigation-ui-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\95eadfe5631d94b5176439fb1cc57a14\transformed\navigation-ui-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\10d652b3d5cacb1acda39d964f2edcde\transformed\navigation-ui-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.8.5] C:\Users\hbter\.gradle\caches\8.9\transforms\10d652b3d5cacb1acda39d964f2edcde\transformed\navigation-ui-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\hbter\.gradle\caches\8.9\transforms\de89ae1f8b8fec547ec21daa76101caf\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\hbter\.gradle\caches\8.9\transforms\de89ae1f8b8fec547ec21daa76101caf\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9069b566a4110bae2f6a7567b01ba68f\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9069b566a4110bae2f6a7567b01ba68f\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\584a132d80a80aede314666ead928bc4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\584a132d80a80aede314666ead928bc4\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bb3396f347add2160f41faf9056459aa\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bb3396f347add2160f41faf9056459aa\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\c465049f1d274691363f20fe94000e03\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\c465049f1d274691363f20fe94000e03\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\57b18d15a034c0bd241e69808d83e1f2\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\57b18d15a034c0bd241e69808d83e1f2\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\69468a232fa06ece6416c37aa1b0e7a5\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\69468a232fa06ece6416c37aa1b0e7a5\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\99fc98d6a341f033ba1c9bac36c12db9\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\hbter\.gradle\caches\8.9\transforms\99fc98d6a341f033ba1c9bac36c12db9\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\a66b90aca61d406dfc4510ca2f284872\transformed\jetified-activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\a66b90aca61d406dfc4510ca2f284872\transformed\jetified-activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\e4e6ccffacb2e2e94807eea8b1d3dd2a\transformed\jetified-activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\e4e6ccffacb2e2e94807eea8b1d3dd2a\transformed\jetified-activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f2579d7c75ae2f74c9de854810b3ccde\transformed\jetified-material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f2579d7c75ae2f74c9de854810b3ccde\transformed\jetified-material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\b7cf2a920108f4ef97e7cdfe3d8ef501\transformed\jetified-activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\hbter\.gradle\caches\8.9\transforms\b7cf2a920108f4ef97e7cdfe3d8ef501\transformed\jetified-activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f36056338509ecbbbd9f8d325812ec5f\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\f36056338509ecbbbd9f8d325812ec5f\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3630d1c8c95e8094dd0963f2120f5bfc\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3630d1c8c95e8094dd0963f2120f5bfc\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\fc75376edcd64f62aa1d6bd7aa284800\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\fc75376edcd64f62aa1d6bd7aa284800\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4f74eee38add3b5be0bf25133d4e3d61\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4f74eee38add3b5be0bf25133d4e3d61\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9bbf5f05781e01994cf9eb2a3ae9698e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9bbf5f05781e01994cf9eb2a3ae9698e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\dd5f3e7bbccfe23e3016ca5f3b9618ca\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\dd5f3e7bbccfe23e3016ca5f3b9618ca\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\8688753b86581ab77dade0e5563b47ba\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\hbter\.gradle\caches\8.9\transforms\8688753b86581ab77dade0e5563b47ba\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\72e3f31d25b547b2dcac539a74b4e0c7\transformed\jetified-lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\72e3f31d25b547b2dcac539a74b4e0c7\transformed\jetified-lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f97669945d7495b26b79edea1d419d66\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f97669945d7495b26b79edea1d419d66\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\11248b3c6d8e558d18616fb859ad1a4b\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\11248b3c6d8e558d18616fb859ad1a4b\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\651b90408b8b8edf43bf1c710d75a9a3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\651b90408b8b8edf43bf1c710d75a9a3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5b024c1d1c9aa19625e30d6026388898\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5b024c1d1c9aa19625e30d6026388898\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\2a8cd26ab4be8987fc47abbf36cef667\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\2a8cd26ab4be8987fc47abbf36cef667\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\b616ebc06b0de418e2fe07e50d703358\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\b616ebc06b0de418e2fe07e50d703358\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5259a71d63bdbe62fc69975053e935e8\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\5259a71d63bdbe62fc69975053e935e8\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\0c45a36162f46a33d3ef82eb91911912\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\0c45a36162f46a33d3ef82eb91911912\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\1d9ac8d8d13153916a382f217d63c4fc\transformed\jetified-lifecycle-livedata-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\1d9ac8d8d13153916a382f217d63c4fc\transformed\jetified-lifecycle-livedata-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\53ad8b4c158b2f650ae709aa75c1ab46\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\53ad8b4c158b2f650ae709aa75c1ab46\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f2569cc2e7a0553fc78aa91fa80d2959\transformed\jetified-lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\f2569cc2e7a0553fc78aa91fa80d2959\transformed\jetified-lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f599d38939b17562fcbcdcc4a5c228da\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f599d38939b17562fcbcdcc4a5c228da\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\8867badfcecbd7766527aed7e5f09f36\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\8867badfcecbd7766527aed7e5f09f36\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f3b15e0005e5506ce634e69381544f45\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\f3b15e0005e5506ce634e69381544f45\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\bd59937952cbe9c0594fe6de842f3b57\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\bd59937952cbe9c0594fe6de842f3b57\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\724d4f815f2a4ac51701725bca5b8aec\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\724d4f815f2a4ac51701725bca5b8aec\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\3066ac688e2faaaf17566d572d75e837\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\3066ac688e2faaaf17566d572d75e837\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\437461e9bbf33601cc129c1f5e48f91b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\437461e9bbf33601cc129c1f5e48f91b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\12fe683841bf6bc6c39531140968e2d2\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\12fe683841bf6bc6c39531140968e2d2\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\40ed1a96e458ab7fcd66e5eb078922e9\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\40ed1a96e458ab7fcd66e5eb078922e9\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\b5cde9b21d2b770d3d792ac231458953\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\b5cde9b21d2b770d3d792ac231458953\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\82d9d53a30085bfe780f0ed5b6b55854\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\82d9d53a30085bfe780f0ed5b6b55854\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\a85ee80527040bf2bddd39ba07b30378\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\a85ee80527040bf2bddd39ba07b30378\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\fd002a1b38b06cf1018b6df862800ed1\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\fd002a1b38b06cf1018b6df862800ed1\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9a256b81fc2bd2e2f019ac8d5a12c880\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\9a256b81fc2bd2e2f019ac8d5a12c880\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\66e41648f9287908820b8eb3fd411a65\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\66e41648f9287908820b8eb3fd411a65\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\980f81d66267368ec602975ff20cf03f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\980f81d66267368ec602975ff20cf03f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\0558b3afd50020ee8a806bf57c628a4f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\0558b3afd50020ee8a806bf57c628a4f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\726e826bbc6f6f8f23e0b9070a470bb6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\726e826bbc6f6f8f23e0b9070a470bb6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4e6500a1c55240d6b4068652f3e19efc\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4e6500a1c55240d6b4068652f3e19efc\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\88ebbe4c946791db7768f9b54ce4b02f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\88ebbe4c946791db7768f9b54ce4b02f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\2488cc48133b3d661595b254a92152d9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\hbter\.gradle\caches\8.9\transforms\2488cc48133b3d661595b254a92152d9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3c7e5cb8d88c9cdd0f9103b4023cc520\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\3c7e5cb8d88c9cdd0f9103b4023cc520\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hbter\.gradle\caches\8.9\transforms\37493b4a8d7668f431e38e4965c5a7d6\transformed\jetified-graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\hbter\.gradle\caches\8.9\transforms\37493b4a8d7668f431e38e4965c5a7d6\transformed\jetified-graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\1839654cfef2957e86c4acadbae2740d\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\1839654cfef2957e86c4acadbae2740d\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\85689f480530918e375e3d3d92bca647\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\85689f480530918e375e3d3d92bca647\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\c4debd7450dfe84448d375d9ee4edbf9\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\c4debd7450dfe84448d375d9ee4edbf9\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e5ff861ee57c50d932c79f458a2e888e\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e5ff861ee57c50d932c79f458a2e888e\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cf2da9f9a1301bae84ce67287b2c14bf\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cf2da9f9a1301bae84ce67287b2c14bf\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\a4aa0fa7810f512413c7a873eefa30ce\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\a4aa0fa7810f512413c7a873eefa30ce\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4350781f7322ba2d2d55364a1b16b2e4\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\4350781f7322ba2d2d55364a1b16b2e4\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\17c2f6b23cd913db5ea64278319b9c14\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\17c2f6b23cd913db5ea64278319b9c14\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\03a56a044de1f025411bf0954701744f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\03a56a044de1f025411bf0954701744f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\97766c7f340ae7e4cce0c5bf7113164c\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\hbter\.gradle\caches\8.9\transforms\97766c7f340ae7e4cce0c5bf7113164c\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\6d440091e6cd38d79f85b9967a866a9c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\6d440091e6cd38d79f85b9967a866a9c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\29d469df94145813b319371269a7f255\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\29d469df94145813b319371269a7f255\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\c533d97648c354225ad9e3899aae96ac\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] C:\Users\hbter\.gradle\caches\8.9\transforms\c533d97648c354225ad9e3899aae96ac\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bd78f61398f9ee314b7e45cf9fe24000\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\bd78f61398f9ee314b7e45cf9fe24000\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\6bf8491d0ab53d9752ee7ed0c572cc4e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\6bf8491d0ab53d9752ee7ed0c572cc4e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e2ac8e73d357e7b8f031982bc0ac340c\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\e2ac8e73d357e7b8f031982bc0ac340c\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\hbter\.gradle\caches\8.9\transforms\603a3b82a079f2baf10c9e65ccba2167\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\hbter\.gradle\caches\8.9\transforms\603a3b82a079f2baf10c9e65ccba2167\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\hbter\OneDrive\Desktop\Android_Drone_App\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\hbter\.gradle\caches\8.9\transforms\d89b146ad9d7eba293fc790b0c6e2b76\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:25:13-67
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hbter\.gradle\caches\8.9\transforms\a6455ae60deeda1a66447d89fa5c5e62\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\hbter\.gradle\caches\8.9\transforms\ac465a577bf8fd91b88b1dbed54d5c18\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\hbter\.gradle\caches\8.9\transforms\20e3312f18a2a0ff10001e43adb8a8c1\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.example.dronefleet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.dronefleet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\hbter\.gradle\caches\8.9\transforms\cd46abea9d16e862d0dfae7b2db85bca\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\hbter\.gradle\caches\8.9\transforms\53577829e3fa20f0f5f8f5f8be6ce1ba\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hbter\.gradle\caches\8.9\transforms\b206324576515182ed23f654626bdb5f\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

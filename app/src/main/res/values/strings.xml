@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Drone Fleet Management</string>
+    <string name="title_drone_list">Drone Fleet</string>
+    <string name="title_drone_detail">Drone Details</string>
+    
+    <!-- Search and Filter -->
+    <string name="search_hint">Search by ID, Name, or Location…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_flying">Flying</string>
+    <string name="filter_idle">Idle</string>
+    <string name="filter_charging">Charging</string>
+    
+    <!-- Sorting -->
+    <string name="sort_by_battery">Sort by Battery</string>
+    <string name="sort_high_to_low">High to Low</string>
+    <string name="sort_low_to_high">Low to High</string>
+    
+    <!-- Detail Screen -->
+    <string name="drone_id_label">Drone ID:</string>
+    <string name="status_label">Status:</string>
+    <string name="location_label">Location:</string>
+    <string name="battery_label">Battery:</string>
+    <string name="altitude_label">Altitude:</string>
+    <string name="speed_label">Speed:</string>
+    <string name="last_updated_label">Last Updated:</string>
+    
+    <!-- Error states -->
+    <string name="no_drones_found">No drones match your search criteria.</string>
+    <string name="empty_list">No drone data available. Pull down to refresh.</string>
+    
+    <!-- Stats labels -->
+    <string name="stat_total">Total</string>
+    <string name="stat_flying">Flying</string>
+    <string name="stat_idle">Idle</string>
+    <string name="stat_charging">Charging</string>
+</resources>

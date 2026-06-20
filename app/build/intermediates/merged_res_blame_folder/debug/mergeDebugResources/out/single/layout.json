@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.dronefleet.app-mergeDebugResources-74:/layout/fragment_drone_detail.xml",
+        "source": "com.example.dronefleet.app-main-77:/layout/fragment_drone_detail.xml"
+    },
+    {
+        "merged": "com.example.dronefleet.app-mergeDebugResources-74:/layout/item_drone.xml",
+        "source": "com.example.dronefleet.app-main-77:/layout/item_drone.xml"
+    },
+    {
+        "merged": "com.example.dronefleet.app-mergeDebugResources-74:/layout/activity_main.xml",
+        "source": "com.example.dronefleet.app-main-77:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.dronefleet.app-mergeDebugResources-74:/layout/fragment_drone_list.xml",
+        "source": "com.example.dronefleet.app-main-77:/layout/fragment_drone_list.xml"
+    }
+]

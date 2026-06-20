@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/droneListFragment">
+
+    <fragment
+        android:id="@+id/droneListFragment"
+        android:name="com.example.dronefleet.ui.list.DroneListFragment"
+        android:label="Drone List"
+        tools:layout="@layout/fragment_drone_list">
+        <action
+            android:id="@+id/action_droneListFragment_to_droneDetailFragment"
+            app:destination="@id/droneDetailFragment"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out"
+            app:popEnterAnim="@android:anim/fade_in"
+            app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/droneDetailFragment"
+        android:name="com.example.dronefleet.ui.detail.DroneDetailFragment"
+        android:label="Drone Detail"
+        tools:layout="@layout/fragment_drone_detail">
+        <argument
+            android:name="droneId"
+            app:argType="string" />
+    </fragment>
+</navigation>
